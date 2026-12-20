@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-ui: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    --font-devanagari: 'Gotu', 'Noto Sans Devanagari', serif;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100%;
+    overflow: hidden;
+    font-family: var(--font-ui);
+    background-color: #0e0906;
+    color: #f5efe6;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+}
+
+/* Subtle muted bhagwa chat canvas with etched सीता राम Devanagari pattern */
+.bhagwa-chat-canvas {
+  background-color: #160e08;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(234, 88, 12, 0.14), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='76' viewBox='0 0 132 76'%3E%3Ctext x='8' y='28' fill='%23f97316' fill-opacity='0.055' font-family='Noto Sans Devanagari, sans-serif' font-size='15' font-weight='600' transform='rotate(-14 38 28)'%3E%E0%A4%B8%E0%A5%80%E0%A4%A4%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%3C/text%3E%3Ctext x='72' y='64' fill='%23fb923c' fill-opacity='0.045' font-family='Noto Sans Devanagari, sans-serif' font-size='15' font-weight='600' transform='rotate(-14 102 64)'%3E%E0%A4%B8%E0%A5%80%E0%A4%A4%E0%A4%BE%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%3C/text%3E%3C/svg%3E");
+  background-size: cover, 132px 76px;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Clean minimal scrollbars */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(249, 115, 22, 0.25);
+  border-radius: 9999px;
+}

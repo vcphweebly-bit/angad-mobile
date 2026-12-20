@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <defs>
+    <linearGradient id="bhagwaBg" x1="0" y1="0" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff851b" />
+      <stop offset="52%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+    <radialGradient id="bhagwaGlow" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#ffb347" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sindoorRed" x1="180" y1="20" x2="180" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff1e1e" />
+      <stop offset="65%" stop-color="#e11d1d" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+    <linearGradient id="ivoryWhite" x1="180" y1="63" x2="180" y2="329" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f5f0e8" />
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#7c2d12" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <!-- Bhagwa Rounded App Icon Background -->
+  <rect width="360" height="360" rx="68" fill="url(#bhagwaBg)" />
+  <rect width="360" height="360" rx="68" fill="url(#bhagwaGlow)" />
+  <rect x="2" y="2" width="356" height="356" rx="66" stroke="#ffd8a8" stroke-opacity="0.22" stroke-width="2" />
+
+  <g filter="url(#softShadow)">
+    <!-- Crisp Urdhva Pundra (White Cradle) -->
+    <path
+      d="M70 63 H144 V216 C144 242 160 254 180 254 C200 254 216 242 216 216 V63 H290 L252 273 C228 263 200 272 180 293 C160 272 132 263 108 273 Z"
+      fill="url(#ivoryWhite)"
+    />
+    <!-- Bottom Sacred Dot -->
+    <circle cx="180" cy="316" r="13.5" fill="url(#ivoryWhite)" />
+    <!-- Central Sindoor Red Flame -->
+    <path
+      d="M180 20 L160 206 C160 229 200 229 200 206 Z"
+      fill="url(#sindoorRed)"
+    />
+  </g>
+</svg>

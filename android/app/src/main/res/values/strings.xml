@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AngadAI</string>
+    <string name="title_activity_main">AngadAI</string>
+    <string name="package_name">com.thecodewright.angadai</string>
+    <string name="custom_url_scheme">com.thecodewright.angadai</string>
+</resources>

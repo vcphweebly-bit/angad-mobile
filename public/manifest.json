@@ -1,0 +1,18 @@
+{
+  "name": "अंगद AI — Mobile",
+  "short_name": "अंगद AI",
+  "description": "Mobile AI assistant powered by Google Gemini with chat, vision, voice, and image generation.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e0906",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "/tilak-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
